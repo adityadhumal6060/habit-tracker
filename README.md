@@ -16,11 +16,6 @@ It aims to solve a useful problem using basic Python programming.
 1. Download the project.
 2. Open the Python file.
 3. Run the program.
-
-## Sample Output
-```text
-Enter your input:
-Output: Your result
-```
+   
 ---
 ⭐ Thank you for visiting my project!
