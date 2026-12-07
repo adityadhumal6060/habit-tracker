@@ -1,5 +1,5 @@
 
-# 🐍 Project Name
+# Habit Tracker🔥
 
 ## About the Project
 This is a python project which helps the user identify whether his daily goals are being achieved or not 
